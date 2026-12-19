@@ -1,0 +1,19 @@
+{% block sw_order_list_grid_columns %}
+    {% parent() %}
+
+    {% block act_order_invoice_number_filter_grid_column %}
+    <template #column-actInvoiceNumbers="{ item }">
+        {{ getActInvoiceNumbers(item) }}
+    </template>
+    {% endblock %}
+{% endblock %}
+
+{% block sw_order_list_bulk_edit_grid_columns_order_date %}
+    {% parent() %}
+
+    {% block act_order_invoice_number_filter_bulk_edit_grid_column %}
+    <template #column-actInvoiceNumbers="{ item }">
+        {{ getActInvoiceNumbers(item) }}
+    </template>
+    {% endblock %}
+{% endblock %}

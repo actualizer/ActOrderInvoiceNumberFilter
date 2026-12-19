@@ -1,7 +1,7 @@
 {
     "name": "actualizer/order-invoice-number-filter",
-    "description": "Invoice number filter for the order overview",
-    "version": "1.0.1",
+    "description": "Invoice number filter and column for the order overview",
+    "version": "1.1.0",
     "type": "shopware-platform-plugin",
     "license": "MIT",
     "authors": [
@@ -24,8 +24,8 @@
             "en-GB": "Actualize: Invoice Number Filter in Order Overview"
         },
         "description": {
-            "de-DE": "Ergänzt die Bestellübersicht um einen Filter nach Rechnungsnummer. Er findet Bestellungen, deren Rechnung oder E-Rechnung die Nummer trägt; mehrere Nummern per Komma.",
-            "en-GB": "Adds an invoice number filter to the order overview. It finds orders whose invoice or e-invoice (ZUGFeRD) carries the entered number; several numbers can be comma-separated."
+            "de-DE": "Ergänzt die Bestellübersicht um einen Filter nach Rechnungsnummer und eine Spalte mit den Rechnungsnummern. Rechnungen und E-Rechnungen zählen; mehrere Nummern per Komma.",
+            "en-GB": "Adds an invoice number filter and an invoice number column to the order overview. Covers invoices and e-invoices (ZUGFeRD); several numbers can be entered comma-separated."
         },
         "manufacturerLink": {
             "de-DE": "https://actualize.de",

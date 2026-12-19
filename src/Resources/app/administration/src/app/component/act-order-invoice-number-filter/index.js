@@ -1,14 +1,7 @@
 import template from './act-order-invoice-number-filter.html.twig';
+import INVOICE_DOCUMENT_TYPES from '../../../constant/invoice-document-types';
 
 const { Criteria } = Shopware.Data;
-
-// ZUGFeRD invoices draw their number from the same `document_invoice` number range
-// as the classic invoice, so all three count as an invoice here.
-const INVOICE_DOCUMENT_TYPES = [
-    'invoice',
-    'zugferd_invoice',
-    'zugferd_embedded_invoice',
-];
 
 Shopware.Component.register('act-order-invoice-number-filter', {
     template,

@@ -4,17 +4,21 @@
             "label": "Invoice number",
             "placeholder": "Enter invoice number …"
         },
+        "column": {
+            "label": "Invoice number"
+        },
         "settings": {
             "info": {
                 "howTo": {
                     "title": "How it works",
-                    "item1": "The plugin needs no configuration. After activation the filter is available to every user who may open the order overview.",
-                    "item2": "Found under <strong>Orders &gt; Overview</strong> &gt; filter sidebar &gt; field <strong>Invoice number</strong> (at the bottom).",
+                    "item1": "The plugin needs no configuration. After activation the filter and the column are available to every user who may open the order overview.",
+                    "item2": "Filter: <strong>Orders &gt; Overview</strong> &gt; filter sidebar &gt; field <strong>Invoice number</strong> (at the bottom).",
                     "item3": "The number has to match exactly: 100 does not find 1000. Several numbers can be separated by commas.",
-                    "item4": "Regular invoices and ZUGFeRD e-invoices count as invoices. Cancellation invoices, credit notes, delivery notes and other documents are ignored, even with the same number."
+                    "item4": "Column <strong>Invoice number</strong>: the last column of the table, listing all invoice numbers of the order. The table settings at the top right move or hide it; sorting by it is not possible.",
+                    "item5": "Regular invoices and ZUGFeRD e-invoices count as invoices. Cancellation invoices, credit notes, delivery notes and other documents are ignored, even with the same number."
                 },
                 "openOrderListLink": "Open the order overview",
-                "description": "Invoice number filter for the order overview.",
+                "description": "Invoice number filter and column for the order overview.",
                 "issues": "Problems or feature requests?"
             }
         }

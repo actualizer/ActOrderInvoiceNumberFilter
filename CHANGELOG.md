@@ -1,3 +1,8 @@
+# 1.1.0
+
+- Added the column "Invoice number" to the order overview. It lists all invoice numbers of an order.
+- Tested with Shopware 6.7.17.1.
+
 # 1.0.1
 
 - Tested with Shopware 6.7.16.0.

@@ -1,11 +1,12 @@
 # ActOrderInvoiceNumberFilter
 
 Adds an **Invoice number** filter to the right-hand filter sidebar of the Shopware 6
-order overview. It finds orders that carry an invoice document with the entered number.
+order overview, which finds orders that carry an invoice document with the entered number, and an
+**Invoice number** column to the order table.
 
 ## Requirements
 
-- Shopware `>=6.7 <6.8`, tested with 6.7.16.0
+- Shopware `>=6.7 <6.8`, tested with 6.7.17.1
 - PHP 8.4 or higher
 
 ## Installation
@@ -31,6 +32,8 @@ bin/console cache:clear
 
 ## Usage
 
+### Filter
+
 Open the order overview, open the filter sidebar and enter an invoice number in the
 **Invoice number** field. Several numbers can be entered separated by commas; an order
 matches if it has an invoice with any of them.
@@ -40,9 +43,17 @@ matches if it has an invoice with any of them.
   `zugferd_embedded_invoice` (the ZUGFeRD e-invoices use the invoice number range).
   Cancellation invoices, credit notes, delivery notes and other documents are ignored,
   even if their number is identical.
-- The filter is available to every user who may open the order overview; there is nothing
-  to configure.
-  Like every other sidebar filter, the entered value is remembered per user.
+- Like every other sidebar filter, the entered value is remembered per user.
+
+### Column
+
+The last column of the order table, **Invoice number**, lists all invoice numbers of an
+order, oldest first and separated by commas. It counts the same document types as the
+filter. It can be moved or hidden through the table settings, like every other column.
+Sorting by it is not possible, because an order can have several invoices.
+
+Filter and column are available to every user who may open the order overview; there is
+nothing to configure.
 
 ## Support
 
